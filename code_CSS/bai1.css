@@ -1,0 +1,18 @@
+body{
+    background-color: bisque;
+}
+h2
+{
+    text-align: center;
+    color:blue;
+}
+p
+{
+    color:rgb(197, 100, 3);
+    font-family:'Courier New', Courier, monospace;
+}
+div
+{
+    color:red;
+    font-weight:bold;
+}

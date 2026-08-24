@@ -1,0 +1,37 @@
+div
+{
+    width:70%;
+    border:2px solid blue;
+}
+img
+{
+    width:220px;
+    height:330px;
+    float:left;
+}
+h1
+{
+    text-align: center;
+    color:brown;
+}
+h2
+{
+    color:blue;
+}
+table
+{
+    background-color: bisque;
+    border-collapse: collapse;
+}
+td
+{
+    width:200px;
+    text-align: center;
+    border:2px solid white;
+}
+tr:nth-child(1){
+    background-color: red;
+}
+tr:nth-child(2){
+    background-color:chartreuse;
+}

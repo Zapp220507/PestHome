@@ -1,0 +1,90 @@
+body{
+    background-color: #FDF5E6;
+    text-align: center;
+    font-family:Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: #5c2a07;
+    height: 90px;
+    display: flex;
+}
+header table{
+    width:100%;
+}
+header img{
+    width:240px;
+    height:80px;
+    float:left;
+}
+header a{
+    color:white;
+    font-weight: bold;
+    text-decoration:none;
+    float:right; 
+    text-align: right;
+}
+#slogan{
+    color:white;
+    font-style:italic;
+    font-size: 25px;
+    text-align: center;
+}
+#hd2 a:hover{
+    color:black;
+}
+
+nav{
+    height: 50px;
+    background-color:rgb(29, 29, 29);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    box-shadow:1px 1px 5px #6c6969;
+}
+nav a{
+    color:white;
+    font-weight:bold;
+    text-decoration:none;
+}
+nav a:hover{
+    background-color: rgb(96, 96, 96);
+    color:white;
+    padding:16px;
+}
+#thongtin{
+    background-color: #5c2a07;
+    color:white;
+    text-align:center;
+}
+main{
+    height: 500px;
+}
+.tt{
+    
+    text-align: left;
+}
+.table{
+    margin:0 auto;
+    border: 1px solid black;
+    box-shadow: 1px 1px 4px black;
+    border-spacing:20px;
+}
+
+footer{
+    height: 170px;
+    background-color:rgb(20, 20, 20);
+    align-items: center;
+    color:white;
+    text-align: left;
+}
+footer img{
+    width:220px;
+    height:80px;
+}
+#tbf1{
+    float:left;
+}
+#tbf2{
+    width:15%;
+}

@@ -1,0 +1,25 @@
+.bg
+{
+    width:60%;
+    border:2px solid red;
+    background-color: blueviolet;
+}
+img
+{
+    width:230px ;
+    height:193px;
+    float:right;
+}
+
+.bang2
+{
+    width:60%;
+    border: 5px solid green;
+}
+
+.bang3
+{
+    width:60%;
+    border: 4px solid green;
+    outline-color: darkgreen;
+}

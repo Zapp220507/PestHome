@@ -1,0 +1,28 @@
+table
+{
+    width:60%;
+    border: 2px solid red;
+    border-collapse: collapse;
+    margin:auto;
+    background-color:bisque;
+}
+th
+{
+    color:deeppink;
+    border: 2px solid red;
+    height: 50px;
+    font-size: 20px;
+}
+#doan1
+{
+    color:darkorchid;
+    border: 2px solid red;
+    padding: 15px;
+}
+#doan2
+{
+    color:blue;
+    font-style: italic;
+    border: 2px solid red;
+    padding: 15px;
+}
